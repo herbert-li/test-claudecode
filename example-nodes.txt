@@ -1,0 +1,10 @@
+# Example nodes file for OVN database rebuild
+# One node name per line
+# Lines starting with # are ignored
+# Empty lines are ignored
+
+worker-node-1
+worker-node-2
+worker-node-3
+master-node-1
+master-node-2
